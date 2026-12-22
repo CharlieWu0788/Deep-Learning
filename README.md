@@ -366,6 +366,6 @@ These modes can also be launched through:
 
 ## 📄 License
 
-This project is licensed under the [MIT License](LICENSE).
+The author's original coursework, code and documentation are licensed under [MITNC-1.0](LICENSE). Teaching materials and third-party datasets retain their original terms.
 
 Bundled Gensim artifacts retain their upstream LGPL license; see [the bundled build and source notes](environment/wheels/README.md).
